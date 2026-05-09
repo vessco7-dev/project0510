@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>뉴콘텐츠능력개발원 - AI영상콘텐츠제작전문가</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Cloudinary Upload Widget -->
+  <script src="https://upload-widget.cloudinary.com/global/all.js" type="text/javascript"></script>
+</head>
+<body>
+
+  <!-- 상단 네비게이션바 -->
+  <nav class="nav-main">
+    <div class="nav-logo" onclick="showSection('home')">
+      <div class="nav-logo-text">뉴콘텐츠능력개발원</div>
+    </div>
+    <div class="nav-links">
+      <a class="nav-link" onclick="showSection('about')">기관소개</a>
+      <a class="nav-link" onclick="showSection('cert')">자격증안내</a>
+      <a class="nav-link" onclick="showSection('edu')">교육프로그램</a>
+      <a class="nav-link" onclick="showSection('apply')">자격증신청</a>
+      <a class="nav-link" onclick="showSection('login')">로그인</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    
+    <!-- 1. 메인 홈 화면 -->
+    <section id="home" class="page-section active">
+      <div class="ds-hero">
+        <div class="ds-hero-inner">
+          <h1>AI영상콘텐츠제작의 시작</h1>
+          <p>미래를 이끌어갈 AI 영상 콘텐츠 전문가로 성장하세요.<br>기초부터 실무까지 체계적인 교육과 자격증 발급을 지원합니다.</p>
+        </div>
+      </div>
+      <div class="ds-grid">
+        <div class="card" onclick="showSection('cert')" style="cursor:pointer;">
+          <div class="card-img">🏆</div>
+          <div class="card-body">
+            <div class="card-title">자격증 안내</div>
+            <div class="card-text">AI영상콘텐츠제작전문가 1급, 2급 자격증 취득 과정을 자세히 알아보세요.</div>
+          </div>
+        </div>
+        <div class="card" onclick="showSection('apply')" style="cursor:pointer;">
+          <div class="card-img">📝</div>
+          <div class="card-body">
+            <div class="card-title">자격증 신청</div>
+            <div class="card-text">온라인으로 간편하게 자격증 과정을 신청하고 관리하세요.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 기관소개 화면 -->
+    <section id="about" class="page-section">
+      <h2 class="section-title">기관소개</h2>
+      <p class="section-desc">뉴콘텐츠능력개발원은 민간자격증 발급기관 및 온라인 교육 전문 기관입니다.</p>
+      <div class="card">
+        <div class="card-body">
+          <h3 style="margin-bottom: 12px;">비전 및 목표</h3>
+          <p>우리는 인공지능 기술의 발전에 발맞추어, 누구나 쉽게 고품질의 영상 콘텐츠를 기획하고 제작할 수 있도록 돕는 것을 목표로 합니다. AI를 활용한 창의적인 아이디어 실현, 뉴콘텐츠능력개발원이 함께합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 자격증안내 화면 -->
+    <section id="cert" class="page-section">
+      <h2 class="section-title">자격증 안내</h2>
+      <p class="section-desc">당 기관에서 발급하는 전문 자격증 목록입니다.</p>
+      <div class="ds-grid">
+        <div class="card">
+          <div class="card-img" style="background: linear-gradient(135deg, #1A4FD4, #0A2A8E)">1급</div>
+          <div class="card-body">
+            <div class="card-category">전문가 과정</div>
+            <div class="card-title">AI영상콘텐츠제작전문가 1급</div>
+            <div class="card-text">AI 도구를 활용한 고급 영상 연출, 자동화 파이프라인 구축 및 실무 프로젝트 마스터 과정.</div>
+            <span class="badge badge-primary">국가등록 민간자격</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img" style="background: linear-gradient(135deg, #5B8BF8, #1A4FD4)">2급</div>
+          <div class="card-body">
+            <div class="card-category">기초 과정</div>
+            <div class="card-title">AI영상콘텐츠제작전문가 2급</div>
+            <div class="card-text">생성형 AI의 기초, 프롬프트 엔지니어링 및 기본 영상 생성/편집 도구 활용 과정.</div>
+            <span class="badge badge-primary">국가등록 민간자격</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 교육프로그램 화면 -->
+    <section id="edu" class="page-section">
+      <h2 class="section-title">교육프로그램</h2>
+      <p class="section-desc">자격증 취득을 위한 100% 온라인 교육 과정입니다.</p>
+      <div class="ds-grid">
+        <div class="card">
+          <div class="card-body">
+            <h3 style="margin-bottom: 10px;">1급 대비반 (실무 심화)</h3>
+            <ul style="padding-left: 20px; line-height: 1.8; color: var(--neutral-700)">
+              <li>AI 비디오 제너레이터 심화 (Sora, Runway 등)</li>
+              <li>AI 오디오 및 배경음악 믹싱</li>
+              <li>상업용 쇼츠/릴스 대량 생산 자동화</li>
+              <li>최종 포트폴리오 제작 프로젝트</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3 style="margin-bottom: 10px;">2급 대비반 (입문)</h3>
+            <ul style="padding-left: 20px; line-height: 1.8; color: var(--neutral-700)">
+              <li>생성형 AI의 이해 (ChatGPT, Midjourney 등)</li>
+              <li>텍스트 기반 비디오 생성 기초</li>
+              <li>무료 AI 툴을 활용한 영상 편집</li>
+              <li>저작권 및 윤리 교육</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 자격증신청 화면 -->
+    <section id="apply" class="page-section">
+      <h2 class="section-title">자격증 신청</h2>
+      <p class="section-desc">아래 양식을 작성하여 자격과정 등록을 신청해주세요.</p>
+      
+      <div class="form-card">
+        <form id="applyForm">
+          <div class="form-group">
+            <label class="form-label">이름 <span class="required">*</span></label>
+            <input type="text" id="applicantName" class="form-input" placeholder="홍길동" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">연락처 <span class="required">*</span></label>
+            <input type="tel" id="applicantPhone" class="form-input" placeholder="010-1234-5678" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">이메일 <span class="required">*</span></label>
+            <input type="email" id="applicantEmail" class="form-input" placeholder="example@naver.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">신청 과정 <span class="required">*</span></label>
+            <select id="applicantCourse" class="form-input form-select" required>
+              <option value="">과정을 선택해주세요</option>
+              <option value="AI영상콘텐츠제작전문가 1급">AI영상콘텐츠제작전문가 1급</option>
+              <option value="AI영상콘텐츠제작전문가 2급">AI영상콘텐츠제작전문가 2급</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">증명사진 업로드 <span class="required">*</span></label>
+            <div id="uploadWidget" class="upload-btn">
+              📁 여기를 눌러 사진을 첨부하세요 (Cloudinary)
+            </div>
+            <!-- 업로드된 사진 미리보기 -->
+            <img id="uploadedImage" class="upload-preview" src="" alt="증명사진">
+            <!-- 업로드된 이미지 URL을 저장할 숨겨진 입력칸 -->
+            <input type="hidden" id="imageUrl" required>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" id="submitBtn">자격증 신청하기</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. 로그인 (관리자 확인용) 화면 -->
+    <section id="login" class="page-section">
+      <h2 class="section-title">관리자 로그인</h2>
+      <p class="section-desc">관리자만 신청 내역을 확인할 수 있습니다.</p>
+      
+      <div id="loginBox" class="form-card">
+        <div class="form-group">
+          <label class="form-label">비밀번호</label>
+          <input type="password" id="adminPassword" class="form-input" placeholder="비밀번호를 입력하세요">
+          <p style="font-size: 12px; color: var(--neutral-500); margin-top: 8px;">(테스트용 임시 비밀번호: 1234)</p>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="checkLogin()">로그인</button>
+      </div>
+
+      <!-- 로그인 성공 시 보여줄 신청 내역 리스트 -->
+      <div id="adminPanel" style="display: none;">
+        <h3 style="margin-bottom: 20px;">자격과정 등록 현황 (DB)</h3>
+        <button class="btn btn-primary" onclick="loadRegistrations()" style="margin-bottom: 20px; width: auto;">데이터 새로고침</button>
+        <div id="registrationList" class="registration-list">
+          <!-- 데이터가 여기에 추가됩니다 -->
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 하단 정보 -->
+  <footer class="footer">
+    <strong>뉴콘텐츠능력개발원 (민간자격증발급기관, 온라인교육)</strong>
+    <p>대표: 이 훈 | 연락처: 010-9811-3343 | 이메일: vessco@naver.com</p>
+    <p>주소: 인천시 서구 가정로8번길 7 2층</p>
+    <p style="margin-top: 20px; color: var(--neutral-600);">© 2025 New Content Competency Development Center. All rights reserved.</p>
+  </footer>
+
+  <!-- 메인 스크립트 연결 (Firebase 등 포함) -->
+  <script type="module" src="app.js"></script>
+  
+  <!-- 간단한 UI 스크립트 (화면 전환용) -->
+  <script>
+    // 메뉴 클릭 시 화면 전환을 담당하는 함수
+    function showSection(sectionId) {
+      // 1. 모든 섹션을 숨깁니다.
+      document.querySelectorAll('.page-section').forEach(section => {
+        section.classList.remove('active');
+      });
+      // 2. 선택한 섹션만 보여줍니다.
+      document.getElementById(sectionId).classList.add('active');
+      
+      // 3. 네비게이션 메뉴의 색상을 변경합니다.
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+      });
+      event.target.classList.add('active');
+      
+      // 화면 최상단으로 이동
+      window.scrollTo(0, 0);
+    }
+
+    // 간단한 관리자 로그인 체크
+    function checkLogin() {
+      const pw = document.getElementById('adminPassword').value;
+      if (pw === '1234') {
+        document.getElementById('loginBox').style.display = 'none';
+        document.getElementById('adminPanel').style.display = 'block';
+        alert('관리자로 로그인되었습니다.');
+        // DB에서 데이터 불러오기 함수 호출 (app.js에 정의됨)
+        if(typeof window.loadRegistrations === 'function') {
+          window.loadRegistrations();
+        }
+      } else {
+        alert('비밀번호가 틀렸습니다.');
+      }
+    }
+  </script>
+</body>
+</html>
